@@ -17,3 +17,4 @@ siguientes conceptos:
 * Color
 * Margin y Padding
 * Selectores de id y clase
+Imagen del lugar ideal para un Desarrollador <img width="1060" height="612" alt="Desktop_Developer" src="https://github.com/user-attachments/assets/40c16bea-36e7-4a7c-b89f-afb1ad951f07" />
