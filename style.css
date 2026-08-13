@@ -1,0 +1,40 @@
+/* Estilos para la clase .razones */
+.razones {
+    color: chocolate;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.razones li {
+    color: chocolate;
+}
+
+/* Estilos para la lista ordenada */
+ol {
+    color: green; /* Verde más oscuro para mejor visibilidad */
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.otras-razones ol {
+    color: #2e7d32;
+}
+
+/* Estilos generales del cuerpo */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Estilos para los títulos */
+h1, h2, h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Asegurar que los spans funcionen correctamente */
+span {
+    display: inline-block;
+}
